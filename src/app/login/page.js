@@ -96,7 +96,7 @@ export default function LoginPage() {
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="mb-1 ml-2 block text-[12px] font-bold text-muted">
-                    Usia (15–49)
+                    Usia (15 sampai 49)
                   </label>
                   <input
                     required={peran === "Pengguna"}

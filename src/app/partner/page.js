@@ -111,7 +111,12 @@ export default function PartnerPage() {
             <div className="mb-4 flex items-center gap-2">
               <ShieldCheck className="h-5 w-5 text-rose-primary" />
               <h2 className="font-display text-[22px] italic text-ink">
-                Data Bersama {shared ? `— ${shared.nama || "(Anonim)"}` : ""}
+                Data Bersama
+                {shared ? (
+                  <span className="ml-2 rounded-full bg-rose-soft px-2.5 py-0.5 align-middle font-sans text-[12px] font-bold not-italic text-rose-primary">
+                    {shared.nama || "Anonim"}
+                  </span>
+                ) : null}
               </h2>
             </div>
 
@@ -147,7 +152,7 @@ export default function PartnerPage() {
                   {shared.izin.subur && shared.subur ? (
                     <div className="mt-1.5 space-y-1 text-[13.5px]">
                       <p className="font-display text-[19px] italic text-fertile-ink">
-                        {formatShortDate(shared.subur.awal_masa_subur)} –{" "}
+                        {formatShortDate(shared.subur.awal_masa_subur)} s.d.{" "}
                         {formatShortDate(shared.subur.akhir_masa_subur)}
                       </p>
                       <p className="text-muted">

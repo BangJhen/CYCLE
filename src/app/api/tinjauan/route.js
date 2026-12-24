@@ -47,7 +47,7 @@ export async function POST(request) {
       throw new HttpError("Keputusan tinjauan tidak valid.", 400);
     }
     if (nomorStr.length < 4 || nomorStr.length > 50) {
-      throw new HttpError("Nomor STR tidak valid (4–50 karakter).", 400);
+      throw new HttpError("Nomor STR tidak valid. Panjang harus 4 sampai 50 karakter.", 400);
     }
     if ((keputusan === "Revision_Needed" || keputusan === "Rejected") && !catatan) {
       throw new HttpError("Catatan revisi wajib diisi bila meminta revisi atau menolak.", 400);

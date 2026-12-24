@@ -43,6 +43,7 @@ html,
 body {
   min-height: 100%;
   overflow-x: clip;
+  overscroll-behavior: none;
   background: radial-gradient(circle at 15% 0%, #ffe6ef 0%, #fff4f8 38%, #f8edf2 100%);
   color: var(--color-ink);
   font-family: var(--font-sans);

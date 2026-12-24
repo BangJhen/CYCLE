@@ -28,7 +28,7 @@ export const USER_GOALS = [
 
 export const CONSENT_TYPES = [
   { value: "Siklus", label: "Data Siklus Menstruasi", desc: "Riwayat tanggal haid, durasi, dan intensitas aliran." },
-  { value: "Gejala", label: "Data Gejala Harian", desc: "Kategori keluhan dan tingkat keparahan 1–5." },
+  { value: "Gejala", label: "Data Gejala Harian", desc: "Kategori keluhan dan tingkat keparahan 1 sampai 5." },
   { value: "Wearable", label: "Sensor Perangkat Wearable", desc: "Suhu basal, detak jantung istirahat, dan langkah harian." },
 ];
 

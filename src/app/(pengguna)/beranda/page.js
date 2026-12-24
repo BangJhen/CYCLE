@@ -120,7 +120,7 @@ export default function BerandaPage() {
       {home?.anomali && (
         <FeedbackBanner
           tone="warning"
-          message={`Pola siklus terdeteksi ${home.anomali}. Aplikasi ini bukan pengganti diagnosis dokter — pertimbangkan berkonsultasi dengan tenaga medis.`}
+          message={`Pola siklus terdeteksi ${home.anomali}. Aplikasi ini bukan pengganti diagnosis dokter. Pertimbangkan berkonsultasi dengan tenaga medis.`}
         />
       )}
 

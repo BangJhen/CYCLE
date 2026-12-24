@@ -124,7 +124,7 @@ export default function DbInspectorDrawer() {
             ))}
           </div>
 
-          <div className="no-scrollbar flex-1 overflow-y-auto p-3.5 text-[12.5px]">
+          <div className="no-scrollbar flex-1 overflow-y-auto overscroll-contain p-3.5 text-[12.5px]">
             {tab === "log" && (
               <div className="space-y-2.5">
                 <p className="text-[11.5px] leading-relaxed text-[#a79ab2]">

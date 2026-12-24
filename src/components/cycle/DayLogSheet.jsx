@@ -170,7 +170,7 @@ export default function DayLogSheet({
         )}
 
         {/* Scrollable body (tanpa scrollbar kasar) */}
-        <div className="no-scrollbar flex-1 overflow-y-auto px-5 pb-6 pt-1">
+        <div className="no-scrollbar flex-1 overflow-y-auto overscroll-contain px-5 pb-6 pt-1">
           <FeedbackBanner message={msg?.text} tone={msg?.tone} className="mb-3.5" />
 
           {isFuture ? (

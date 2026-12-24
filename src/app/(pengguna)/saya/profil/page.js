@@ -68,7 +68,7 @@ export default function ProfilPage() {
           />
         </div>
         <div>
-          <label className="mb-1 block text-[12px] font-bold text-muted">Usia (15–49 tahun)</label>
+          <label className="mb-1 block text-[12px] font-bold text-muted">Usia (15 sampai 49 tahun)</label>
           <input
             required
             type="number"
