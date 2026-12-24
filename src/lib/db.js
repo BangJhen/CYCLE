@@ -58,8 +58,8 @@ async function upgradeDemoHashes(db) {
 }
 
 export async function getDb() {
-  if (!globalThis.__anindyaDbPromise) {
-    globalThis.__anindyaDbPromise = (async () => {
+  if (!globalThis.__cycleDbPromise) {
+    globalThis.__cycleDbPromise = (async () => {
       const dataDir = getDataDir();
       fs.mkdirSync(dataDir, { recursive: true });
       const db = new PGlite(dataDir);
@@ -68,7 +68,7 @@ export async function getDb() {
       return db;
     })();
   }
-  return globalThis.__anindyaDbPromise;
+  return globalThis.__cycleDbPromise;
 }
 
 export async function query(sql, params = []) {

@@ -1,5 +1,5 @@
-const store = globalThis.__anindyaTxStore || { seq: 0, logs: [] };
-globalThis.__anindyaTxStore = store;
+const store = globalThis.__cycleTxStore || { seq: 0, logs: [] };
+globalThis.__cycleTxStore = store;
 
 export function formatSqlPreview(sql, params = []) {
   let text = String(sql).trim();

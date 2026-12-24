@@ -1,8 +1,8 @@
 {
-  "name": "anindya-femtech",
+  "name": "cycle-femtech",
   "version": "1.0.0",
   "private": true,
-  "description": "Prototipe Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan (Anindya / CYCLE) — Kelompok Tiga Bait, Telkom University",
+  "description": "Prototipe Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan (CYCLE) — Kelompok Tiga Bait, Telkom University",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

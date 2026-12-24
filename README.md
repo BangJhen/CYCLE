@@ -1,4 +1,4 @@
-# Anindya — Aplikasi Pemantauan Kesehatan Reproduksi Perempuan
+# CYCLE — Aplikasi Pemantauan Kesehatan Reproduksi Perempuan
 
 Prototipe web **full-stack** untuk sistem informasi pemantauan kesehatan reproduksi perempuan (*Femtech*), dikembangkan oleh **Kelompok Tiga Bait** — Rekayasa Sistem Informasi (RSI), Telkom University.
 
@@ -38,8 +38,8 @@ npm -v
 
 ```bash
 # 1. Clone repositori ini
-git clone https://github.com/BangJhen/anindya-femtech.git
-cd anindya-femtech
+git clone https://github.com/BangJhen/CYCLE.git
+cd CYCLE
 
 # 2. Pasang dependensi
 npm install
@@ -126,7 +126,7 @@ Seluruh akun demo dibuat dari `database/schema-seed.sql` dan otomatis diberi has
 ## Struktur Repositori
 
 ```text
-anindya-femtech/
+CYCLE/
 ├── database/
 │   ├── schema-seed.sql         # Skema & data sintetis PostgreSQL asli
 │   ├── queries.sql             # Kumpulan 32 query analitik & operasional PostgreSQL
@@ -134,7 +134,7 @@ anindya-femtech/
 ├── docs/
 │   └── DESIGN_GUIDELINE.md     # Panduan warna, tipografi, komponen, & tone UI
 ├── public/images/
-│   └── anindya-logo.png        # Logo Anindya
+│   └── cycle-logo.png          # Logo CYCLE (favicon & header)
 ├── scripts/
 │   ├── init-db.mjs             # Inisialisasi PGlite lokal
 │   ├── reset-db.mjs            # Reset & re-seed PGlite lokal

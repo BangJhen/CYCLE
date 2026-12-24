@@ -28,7 +28,7 @@ export default function PortalHeader({ user, subtitle }) {
           <BrandMark size={34} />
           <div>
             <p className="font-display text-[20px] italic leading-tight text-ink">
-              Anindya{" "}
+              CYCLE{" "}
               <span className="font-sans text-[11px] font-bold not-italic uppercase tracking-[0.09em] text-rose-primary">
                 {ROLE_LABELS[user?.peran] || user?.peran}
               </span>

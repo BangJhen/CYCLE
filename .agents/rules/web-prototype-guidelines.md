@@ -1,4 +1,4 @@
-# Web Prototype Guidelines — Anindya (Femtech)
+# Web Prototype Guidelines — CYCLE (Femtech)
 
 Aturan ini berlaku untuk seluruh pengembangan kode Next.js, API route, basis data lokal, dan dokumentasi di repositori ini.
 
@@ -38,7 +38,7 @@ Aturan ini berlaku untuk seluruh pengembangan kode Next.js, API route, basis dat
 - Jangan membuat komponen di dalam fungsi komponen lain.
 - Gunakan `useTransition` atau state loading lokal yang jelas saat submit form.
 - Impor ikon secara langsung dari `lucide-react` (tree-shakeable).
-- Simpan aset statis (logo) di `public/images/anindya-logo.png`, bukan string base64 raksasa di kode JS.
+- Simpan aset statis (logo) di `public/images/cycle-logo.png` dan favicon tab di `src/app/icon.png`, bukan string base64 raksasa di kode JS.
 
 ## 5. Konsistensi Desain UI
 - Wajib mematuhi token warna, tipografi, radius, elevasi, dan tone komunikasi pada [docs/DESIGN_GUIDELINE.md](file:///Users/bangjhener/Desktop/Telkom/Semester%205/RSI/Tugas/Tubes/docs/DESIGN_GUIDELINE.md).

@@ -16,9 +16,9 @@ const quicksand = Quicksand({
 });
 
 export const metadata = {
-  title: "Anindya — Pemantauan Kesehatan Reproduksi",
+  title: "CYCLE",
   description:
-    "Prototipe Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan oleh Kelompok Tiga Bait, Telkom University.",
+    "Prototipe Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan — Kelompok Tiga Bait, Telkom University.",
 };
 
 export default function RootLayout({ children }) {

@@ -1,6 +1,6 @@
-# Design Guideline — Anindya
+# Design Guideline — CYCLE
 
-**Anindya** adalah prototipe Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan (*Femtech*) oleh Kelompok Tiga Bait (Telkom University). Dokumen ini menjadi acuan tunggal desain visual, interaksi, dan suara produk agar antarmuka konsisten, sederhana, modern, dan tetap hangat serta feminin di seluruh peran (**Pengguna**, **Partner**, **Admin Konten**, dan **Tenaga Medis**).
+**CYCLE** adalah prototipe Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan (*Femtech*) oleh Kelompok Tiga Bait (Telkom University). Dokumen ini menjadi acuan tunggal desain visual, interaksi, dan suara produk agar antarmuka konsisten, sederhana, modern, dan tetap hangat serta feminin di seluruh peran (**Pengguna**, **Partner**, **Admin Konten**, dan **Tenaga Medis**).
 
 ---
 
@@ -87,13 +87,13 @@ Memakai dua pasangan Google Fonts melalui `next/font/google`:
   - Bingkai terpusat `max-w-[440px]` di desktop dengan latar blush bertekstur radial sangat halus agar tetap terasa seperti aplikasi mobile pendamping yang elegan.
   - Navigasi bawah fixed 5 menu: **Hari Ini**, **Kalender**, **Wawasan**, **Edukasi**, **Saya**.
 - **Layar Desktop-Friendly (Partner, Admin Konten, Tenaga Medis)**:
-  - Kontainer `max-w-[1040px]` dengan header atas bersih berisi logo Anindya, peran aktif, tombol **Reset Data Demo**, dan **Keluar**.
+  - Kontainer `max-w-[1040px]` dengan header atas bersih berisi logo CYCLE, peran aktif, tombol **Reset Data Demo**, dan **Keluar**.
 
 ---
 
 ## 5. Ikonografi & Logo
 
-- **Logo Resmi**: `public/images/anindya-logo.png` (bulan sabit dengan siluet wajah perempuan bernuansa rose) diekstrak dari prototipe HTML DPSI.
+- **Logo Resmi**: `public/images/cycle-logo.png` dan favicon tab `src/app/icon.png` (bulan sabit dengan siluet wajah perempuan bernuansa rose).
   - Halaman Masuk/Daftar: lebar `116px` di tengah atas dengan drop-shadow rose halus.
   - Header/App Bar: lebar `34px–38px`.
 - **Ikon**: Wajib memakai **`lucide-react`** dengan `strokeWidth={1.65}` untuk konsistensi garis halus. Jangan gunakan emoji sebagai ikon navigasi, tab, atau tombol utama.

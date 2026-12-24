@@ -103,7 +103,7 @@ export default function BerandaPage() {
           <BrandMark size={36} />
           <div>
             <p className="text-[12px] font-semibold text-muted">
-              Halo, {user?.nama || "Sahabat Anindya"}
+              Halo, {user?.nama || "Sahabat CYCLE"}
             </p>
             <h1 className="font-display text-[26px] italic leading-none text-ink">
               {dt.getDate()} {MONTH_NAMES[dt.getMonth()]}

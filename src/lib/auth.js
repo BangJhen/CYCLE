@@ -3,11 +3,11 @@ import { cookies } from "next/headers";
 import { query } from "./db";
 import { HttpError } from "./http";
 
-const COOKIE_NAME = "anindya_session";
+const COOKIE_NAME = "cycle_session";
 const MAX_AGE_SECONDS = 60 * 60 * 24 * 7; // 7 hari
 
 function getSecret() {
-  return process.env.SESSION_SECRET || "anindya-local-demo-secret-change-in-production";
+  return process.env.SESSION_SECRET || "cycle-local-demo-secret-change-in-production";
 }
 
 export function hashPassword(password) {

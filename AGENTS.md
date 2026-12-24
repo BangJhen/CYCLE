@@ -1,7 +1,7 @@
 # AGENTS.md - Workspace Context & Instructions
 
 ## Project Context
-- **Application**: **Anindya** — Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan (*Femtech*)
+- **Application**: **CYCLE** — Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan (*Femtech*)
 - **Course / Team**: Rekayasa Sistem Informasi (RSI), Telkom University — Kelompok Tiga Bait
 - **Role**: **Full-Stack Web Prototype Engineer & UI/UX Designer**
 - **Reference Documents**:
