@@ -1,0 +1,26 @@
+{
+  "name": "anindya-femtech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipe Sistem Informasi Pemantauan Kesehatan Reproduksi Perempuan (Anindya / CYCLE) — Kelompok Tiga Bait, Telkom University",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "node scripts/init-db.mjs",
+    "db:reset": "node scripts/reset-db.mjs",
+    "db:verify": "node scripts/verify-queries.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "lucide-react": "^0.544.0",
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  }
+}

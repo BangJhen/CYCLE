@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand & Surface */
+  --color-rose-primary: #d6336c;
+  --color-rose-action: #e84c7a;
+  --color-rose-soft: #fce4ec;
+  --color-rose-blush: #fff1f5;
+  --color-canvas: #fff7fa;
+  --color-surface: #ffffff;
+  --color-line: #f0d6e0;
+  --color-ink: #2b2430;
+  --color-muted: #746a7b;
+
+  /* Cycle Semantics */
+  --color-period: #e84c7a;
+  --color-fertile-bg: #e4eeff;
+  --color-fertile-ink: #2459a8;
+  --color-ovulation: #3b8cf0;
+  --color-lavender: #7c5cd6;
+  --color-lavender-soft: #f2ecff;
+
+  /* Status */
+  --color-ok-bg: #e2f7ee;
+  --color-ok-ink: #166547;
+  --color-warn-bg: #fff4db;
+  --color-warn-ink: #875800;
+  --color-err-bg: #fde8e8;
+  --color-err-ink: #a61e24;
+  --color-neutral-bg: #f3eff4;
+  --color-neutral-ink: #5e5466;
+
+  /* Fonts */
+  --font-sans: var(--font-quicksand), "Quicksand", system-ui, sans-serif;
+  --font-display: var(--font-playfair), "Playfair Display", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  overflow-x: clip;
+  background: radial-gradient(circle at 15% 0%, #ffe6ef 0%, #fff4f8 38%, #f8edf2 100%);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.soft-card {
+  background: #ffffff;
+  border: 1px solid #f0d6e0;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px -22px rgba(214, 51, 108, 0.25);
+}
+
+.soft-input {
+  width: 100%;
+  padding: 0.7rem 0.95rem;
+  border: 1.5px solid #f0d6e0;
+  border-radius: 16px;
+  background: #fffafb;
+  color: #2b2430;
+  font-size: 0.9375rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.soft-input:focus {
+  outline: none;
+  border-color: #e84c7a;
+  box-shadow: 0 0 0 4px rgba(232, 76, 122, 0.12);
+  background: #ffffff;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.78rem 1.35rem;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #f05a86 0%, #d6336c 100%);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  box-shadow: 0 8px 20px -8px rgba(214, 51, 108, 0.55);
+  transition: transform 140ms ease, filter 140ms ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.03);
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.15rem;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #d6336c;
+  border: 1.5px solid #f0c2d2;
+  font-weight: 700;
+  font-size: 0.875rem;
+  transition: background 140ms ease, border-color 140ms ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #fff2f6;
+  border-color: #e84c7a;
+}
+
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.58rem 1.1rem;
+  border-radius: 9999px;
+  background: #fff5f5;
+  color: #a61e24;
+  border: 1.5px solid #f3c4c6;
+  font-weight: 700;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.btn-danger:hover {
+  background: #fde8e8;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.46rem 0.9rem;
+  border-radius: 9999px;
+  border: 1.5px solid #f0d6e0;
+  background: #ffffff;
+  color: #554b5c;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.chip:hover {
+  border-color: #e88aa8;
+  background: #fff7fa;
+}
+
+.chip-active {
+  background: #e84c7a;
+  color: #ffffff;
+  border-color: #e84c7a;
+  box-shadow: 0 5px 14px -6px rgba(232, 76, 122, 0.55);
+}
+
+.chip-lavender {
+  background: #7c5cd6;
+  color: #ffffff;
+  border-color: #7c5cd6;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sheet-animate {
+  animation: sheetSlideUp 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes fadeInSoft {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.backdrop-animate {
+  animation: fadeInSoft 180ms ease-out forwards;
+}
