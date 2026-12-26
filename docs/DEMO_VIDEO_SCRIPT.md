@@ -1,31 +1,31 @@
-# Script Voiceover Video Demo — CYCLE (Exact 3:00)
+# Script Voiceover Video Demo CYCLE (03:00)
 
-Gunakan naskah ini untuk mengisi suara (**voiceover**) di atas video `CYCLE_Demo_Final.mp4` (`1920x1080`, `30fps`, durasi tepat `03:00`).
-Setiap paragraf sudah dicocokkan detik-per-detik dengan subtitle yang tertanam di video maupun file `CYCLE_Demo_Subtitles.srt`.
+Gunakan naskah ini untuk mengisi suara di atas video `CYCLE_Demo_Final.mp4` (`1920x1080`, `30fps`, durasi tepat `03:00`).
+Seluruh kalimat sudah sinkron dengan subtitle di video dan file `CYCLE_Demo_Subtitles.srt`.
 
 ## Scene 1 · Pembuka (`00:00` sampai `00:10`)
-> Halo semuanya. Ini adalah demo prototipe CYCLE dari Kelompok Tiga Bait. Aplikasi pemantauan kesehatan reproduksi dengan Next.js dan PostgreSQL lokal.
+> Halo semuanya. Ini adalah demo aplikasi CYCLE dari Kelompok Tiga Bait. Platform pemantauan kesehatan reproduksi berbasis Next.js dan PostgreSQL.
 
-## Scene 2 · Masuk & Daftar (UC-01) (`00:10` sampai `00:26`)
-> Kita mulai dari halaman masuk yang memakai logo baru CYCLE dan palet blush lembut. Pengguna baru bisa mendaftar sebagai Pengguna atau Partner dengan validasi lengkap. Untuk demo, kita langsung masuk memakai akun demo01.
+## Scene 2 · Masuk & Daftar (`00:10` sampai `00:26`)
+> Kita mulai dari halaman masuk yang bersih dengan logo CYCLE dan nuansa lembut. Pengguna baru bisa mendaftar sebagai Pengguna maupun Partner dengan mudah. Untuk demo ini, kita masuk menggunakan akun Pengguna.
 
-## Scene 3 · Hari Ini & Prediksi (UC-05) (`00:26` sampai `00:46`)
-> Di layar Hari Ini, cincin siklus menampilkan fase aktif serta hitung mundur haid berikutnya. Sistem otomatis menghitung prediksi dan deteksi anomali melalui Algo-001. Pengguna juga dapat mencatat gejala harian secara cepat cukup dengan satu ketuk.
+## Scene 3 · Hari Ini & Prediksi (`00:26` sampai `00:46`)
+> Di layar Hari Ini, cincin siklus menampilkan fase aktif dan hitung mundur haid. Aplikasi otomatis memperkirakan haid berikutnya serta mendeteksi pola tidak teratur. Pengguna juga dapat mencatat gejala harian hanya dengan satu ketuk.
 
-## Scene 4 · Kalender & CRUD Harian (UC-02 s.d. UC-04) (`00:46` sampai `01:14`)
-> Halaman Kalender menampilkan riwayat dan prediksi beberapa bulan sekaligus. Ketuk tanggal untuk membuka modal bertab Haid, Gejala, dan Mood tanpa scrollbar kasar. Saat siklus baru disimpan, durasi dan intensitas aliran tercatat ke PostgreSQL. Tab Gejala dan Mood memudahkan pencatatan keluhan beserta jurnal singkat. Kembali ke beranda, cincin siklus langsung diperbarui menjadi Hari ke-1.
+## Scene 4 · Kalender & Catatan Harian (`00:46` sampai `01:14`)
+> Halaman Kalender menampilkan riwayat serta prediksi beberapa bulan sekaligus. Ketuk tanggal untuk membuka catatan bertab Haid, Gejala, dan Mood. Saat jadwal haid disimpan, data langsung tersimpan rapi di PostgreSQL. Tab Gejala dan Mood memudahkan pencatatan keluhan dan jurnal harian. Begitu kembali ke beranda, cincin siklus langsung berubah menjadi Hari ke-1.
 
-## Scene 5 · Wawasan & Tabel Editable (UC-06) (`01:14` sampai `01:36`)
-> Menu Wawasan merangkum rata-rata siklus, durasi haid, dan skor keyakinan prediksi. Grafik SVG menampilkan tren panjang siklus, durasi haid, serta gejala tersering. Riwayat haid di bawahnya bisa ditambah, diubah, atau dihapus langsung per baris.
+## Scene 5 · Wawasan & Riwayat (`01:14` sampai `01:36`)
+> Menu Wawasan merangkum rata-rata siklus, durasi haid, dan tingkat konsistensi. Grafik menampilkan tren panjang siklus, durasi haid, dan gejala yang paling sering. Riwayat haid dapat ditambah, diubah, atau dihapus langsung dari daftar.
 
-## Scene 6 · Edukasi Terverifikasi (UC-08 s.d. UC-10) (`01:36` sampai `01:52`)
-> Menu Edukasi hanya menampilkan materi terbit yang sudah disetujui tenaga medis ber-STR. Seluruh kategori tersusun rapi dengan chip wrap sehingga bebas scroll horizontal.
+## Scene 6 · Edukasi Terverifikasi Medis (`01:36` sampai `01:52`)
+> Menu Edukasi hanya menampilkan materi yang sudah diverifikasi tenaga medis. Seluruh kategori tersusun rapi sehingga nyaman dibaca di layar smartphone.
 
-## Scene 7 · Menu Saya & Privasi UU PDP (UC-07, UC-11 s.d. UC-16) (`01:52` sampai `02:24`)
-> Menu Saya mengumpulkan pengaturan profil, mode anonim, dan fitur lanjutan. Fitur Kehamilan menghitung HPL serta trimester otomatis melalui Algo-002. Tersedia Kalkulator Kesehatan dan sinkronisasi sensor Wearable berbasis izin. Berbagi ke partner membuat token unik 64 karakter hex sesuai izin per kategori data. Pengaturan Privasi mengikuti prinsip UU PDP termasuk hapus data terverifikasi sandi.
+## Scene 7 · Menu Saya & Privasi (`01:52` sampai `02:24`)
+> Menu Saya menyimpan pengaturan profil, mode anonim, dan fitur pendukung. Fitur Kehamilan otomatis menghitung perkiraan lahir dan usia minggu kandungan. Tersedia Kalkulator Kesehatan dan sinkronisasi perangkat wearable. Fitur Berbagi ke Partner membuat tautan unik dengan izin sesuai pilihan pengguna. Menu Privasi melindungi data kesehatan sesuai prinsip pelindungan data pribadi.
 
-## Scene 8 · Portal Partner, Admin & Tenaga Medis (UC-17 s.d. UC-20) (`02:24` sampai `02:42`)
-> Di portal Partner, akses bersifat baca-saja sesuai kategori yang diizinkan pengguna. Portal Admin menyajikan Statistik Anonim tanpa identitas serta alur draf konten. Tenaga Medis memvalidasi nomor STR aktif sebelum menyetujui konten untuk terbit.
+## Scene 8 · Portal Partner, Admin & Tenaga Medis (`02:24` sampai `02:46`)
+> Di portal Partner, pasangan hanya melihat informasi yang diizinkan pengguna. Portal Admin menyajikan statistik ringkas tanpa identitas pribadi serta draf konten. Tenaga Medis memeriksa dan menyetujui materi edukasi dengan nomor STR aktif.
 
-## Scene 9 · Inspektor DB & Penutup (`02:42` sampai `03:00`)
-> Inspektor DB membuktikan setiap aksi berjalan sebagai transaksi COMMIT dan ROLLBACK. Seluruh 18 tabel PostgreSQL tersimpan lokal di folder data PGlite tanpa Docker. Repo publik CYCLE siap dijalankan ulang dengan npm install, db:init, dan dev. Terima kasih.
+## Scene 9 · Penutup (`02:46` sampai `03:00`)
+> Seluruh fitur saling terhubung secara rapi memakai Next.js dan PostgreSQL. Terima kasih telah menyaksikan demo aplikasi CYCLE dari Kelompok Tiga Bait.
