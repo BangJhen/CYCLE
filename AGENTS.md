@@ -24,9 +24,16 @@
 ---
 
 ## Strict Engineering & Design Rules
-Wajib mematuhi [.agents/rules/web-prototype-guidelines.md](.agents/rules/web-prototype-guidelines.md) dan [docs/DESIGN_GUIDELINE.md](docs/DESIGN_GUIDELINE.md):
+Wajib mematuhi [.agents/rules/web-prototype-guidelines.md](.agents/rules/web-prototype-guidelines.md), [.agents/rules/demo-video-production.md](.agents/rules/demo-video-production.md), dan [docs/DESIGN_GUIDELINE.md](docs/DESIGN_GUIDELINE.md):
 1. Pertahankan nama tabel, kolom, UUID, dan nilai enum persis seperti `database/schema-seed.sql`.
 2. Setiap operasi tulis melewati `withTransaction()` di `src/lib/db.js` dengan query parameterized.
 3. Jaga estetika *Soft Editorial Wellness* (`Playfair Display` + `Quicksand`, palet blush/berry rose + periwinkle masa subur, ikon `lucide-react`) secara konsisten di semua peran.
 4. Hindari horizontal scroll dan scrollbar kasar pada modal/sheet/chip filter; gunakan wrap atau tab segmented yang rapi.
 5. Patuhi prinsip privasi UU PDP (`mode_anonim`, `Persetujuan`, dan tidak pernah mengembalikan `kata_sandi_hash`).
+
+---
+
+## Active Video & Web Skills
+- **Web**: `frontend-design`, `vercel-react-best-practices`, `clerk-backend-api`.
+- **Video Demo**: `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `orca-computer-use`.
+- **Acuan Video**: [docs/DEMO_VIDEO_SCRIPT.md](docs/DEMO_VIDEO_SCRIPT.md) dan [docs/DEMO_SUBTITLES.srt](docs/DEMO_SUBTITLES.srt).

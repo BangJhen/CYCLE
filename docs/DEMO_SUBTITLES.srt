@@ -1,0 +1,144 @@
+1
+00:00:00,500 --> 00:00:05,500
+Halo semuanya. Ini adalah demo prototipe
+CYCLE dari Kelompok Tiga Bait.
+
+2
+00:00:05,800 --> 00:00:11,500
+Aplikasi pemantauan kesehatan reproduksi
+yang dibangun dengan Next.js dan Tailwind.
+
+3
+00:00:11,800 --> 00:00:17,500
+Basis datanya memakai PostgreSQL lokal
+PGlite tanpa perlu Docker.
+
+4
+00:00:17,800 --> 00:00:22,000
+Mari kita masuk menggunakan akun demo
+sebagai Pengguna.
+
+5
+00:00:22,500 --> 00:00:29,000
+Di layar Hari Ini, cincin siklus langsung
+menunjukkan fase haid dan masa subur.
+
+6
+00:00:29,300 --> 00:00:36,500
+Prediksi haid berikutnya dan deteksi anomali
+dihitung otomatis melalui Algo-001.
+
+7
+00:00:37,000 --> 00:00:44,000
+Pengguna bisa mencatat gejala cepat satu
+ketuk dan melihat wawasan harian.
+
+8
+00:00:44,500 --> 00:00:54,500
+Tampilan dibuat lembut dan konsisten agar
+nyaman dipakai setiap hari.
+
+9
+00:00:55,000 --> 00:01:02,000
+Halaman Kalender menampilkan riwayat dan
+prediksi beberapa bulan sekaligus.
+
+10
+00:01:02,500 --> 00:01:10,500
+Ketuk tanggal untuk membuka modal bertab
+Haid, Gejala, dan Mood.
+
+11
+00:01:11,000 --> 00:01:19,500
+Jika siklus bertumpuk, validasi menolak
+input dan transaksi di-rollback.
+
+12
+00:01:20,000 --> 00:01:34,500
+Saat data valid disimpan, kalender dan
+prediksi langsung diperbarui real time.
+
+13
+00:01:35,000 --> 00:01:44,500
+Menu Wawasan merangkum tren panjang siklus,
+durasi haid, dan gejala tersering.
+
+14
+00:01:45,000 --> 00:01:55,000
+Riwayat haid dapat diubah langsung per baris
+tanpa berpindah halaman.
+
+15
+00:01:55,500 --> 00:02:04,500
+Setiap perubahan otomatis menghitung ulang
+rata-rata dan skor keyakinan prediksi.
+
+16
+00:02:05,000 --> 00:02:14,500
+Menu Edukasi hanya menampilkan konten terbit
+yang telah disetujui tenaga medis ber-STR.
+
+17
+00:02:15,000 --> 00:02:24,500
+Tersedia filter kategori untuk artikel,
+gambar, audio, video, dan animasi.
+
+18
+00:02:25,000 --> 00:02:35,000
+Di menu Saya tersedia profil, mode anonim,
+serta pemantauan kehamilan Algo-002.
+
+19
+00:02:35,500 --> 00:02:46,000
+Ada juga kalkulator kesehatan dan simulasi
+sinkronisasi perangkat wearable.
+
+20
+00:02:46,500 --> 00:02:58,000
+Fitur berbagi ke partner memakai token unik
+64 karakter hex dengan izin per kategori.
+
+21
+00:02:58,500 --> 00:03:09,500
+Pengaturan privasi mendukung persetujuan
+UU PDP serta hapus data terverifikasi sandi.
+
+22
+00:03:10,000 --> 00:03:20,500
+Di portal Partner, akses bersifat baca-saja
+dan hanya menampilkan kategori yang diizinkan.
+
+23
+00:03:21,000 --> 00:03:31,500
+Jika mode anonim aktif, nama pengguna akan
+otomatis disembunyikan.
+
+24
+00:03:32,000 --> 00:03:43,500
+Admin Konten memantau statistik agregat
+anonim tanpa menampilkan identitas pribadi.
+
+25
+00:03:44,000 --> 00:03:54,500
+Admin membuat draf konten edukasi lalu
+mengajukannya ke antrian tinjauan medis.
+
+26
+00:03:55,000 --> 00:04:05,000
+Tenaga Medis memvalidasi nomor STR aktif
+sebelum menyetujui atau meminta revisi.
+
+27
+00:04:05,500 --> 00:04:14,500
+Hanya konten berstatus disetujui yang bisa
+diterbitkan kepada pengguna.
+
+28
+00:04:15,000 --> 00:04:26,000
+Inspektor DB membuktikan setiap aksi tercatat
+sebagai transaksi BEGIN, COMMIT, atau ROLLBACK.
+
+29
+00:04:26,500 --> 00:04:38,000
+Repo CYCLE siap dijalankan ulang cukup dengan
+npm install, db:init, dan npm run dev. Terima kasih.
