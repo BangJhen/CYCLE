@@ -1,6 +1,5 @@
 import { Playfair_Display, Quicksand } from "next/font/google";
 import "./globals.css";
-import DbInspectorDrawer from "@/components/layout/DbInspectorDrawer";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -26,7 +25,6 @@ export default function RootLayout({ children }) {
     <html lang="id" className={`${playfair.variable} ${quicksand.variable}`}>
       <body className="antialiased selection:bg-rose-soft selection:text-rose-primary">
         {children}
-        <DbInspectorDrawer />
       </body>
     </html>
   );

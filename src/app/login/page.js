@@ -60,8 +60,8 @@ export default function LoginPage() {
   }
 
   return (
-    <main className="min-h-screen px-4 py-8 sm:grid sm:place-items-center">
-      <div className="mx-auto w-full max-w-[430px] overflow-hidden rounded-[32px] border border-line bg-gradient-to-b from-rose-blush via-white to-white px-7 py-9 shadow-[0_24px_60px_-28px_rgba(214,51,108,0.32)]">
+    <main className="min-h-screen bg-gradient-to-b from-rose-blush via-white to-white sm:grid sm:place-items-center sm:bg-none sm:px-4 sm:py-8">
+      <div className="mx-auto flex min-h-screen w-full max-w-[430px] flex-col justify-center bg-gradient-to-b from-rose-blush via-white to-white px-6 py-8 sm:min-h-0 sm:overflow-hidden sm:rounded-[32px] sm:border sm:border-line sm:px-7 sm:py-9 sm:shadow-[0_24px_60px_-28px_rgba(214,51,108,0.32)]">
         <div className="text-center">
           <div className="mx-auto mb-3 flex justify-center">
             <BrandMark size={114} />
